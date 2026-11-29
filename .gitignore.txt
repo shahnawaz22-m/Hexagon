@@ -1,0 +1,19 @@
+
+# Dependencies
+node_modules/
+
+# Parcel generated files
+.parcel-cache/
+build/
+dist/
+
+# Environment variables
+.env
+.env.*
+
+# Editor settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db

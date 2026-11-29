@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Farmer Token Wallet</title>
+    <!-- Add Font Awesome CDN for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: rgba(0, 128, 0, 0.8); /* Green background with some transparency */
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+        }
+        input[type="text"], input[type="password"], select {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+        .login-button, .add-tokens-button {
+            background-color: green;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .login-button:hover, .add-tokens-button:hover {
+            background-color: darkgreen;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Farmer Login</h2>
+        <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Enter your username">
+        </div>
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter your password">
+        </div>
+        <button class="login-button" onclick="login()">Login</button>
+        <div id="token-wallet">Token Wallet: <i class="fas fa-wallet"></i> <span id="token-balance">0</span></div>
+    </div>
+
+    <script>
+        var tokens = 0; // Initial token balance
+
+        function updateTokenBalance() {
+            document.getElementById("token-balance").textContent = tokens;
+        }
+
+        function login() {
+            // Implement your login logic here
+
+            // For the sake of this example, we'll assume the farmer is logged in.
+            // You can replace this with your actual login logic.
+
+            var acresOwned = prompt("How many acres of land do you own?");
+            var tokensToAdd = 0;
+
+            if (acresOwned >= 2 && acresOwned <= 5) {
+                tokensToAdd = 6;
+            } else if (acresOwned > 5) {
+                tokensToAdd = 10;
+            }
+
+            tokens += tokensToAdd;
+            updateTokenBalance();
+            alert("You've logged in! You've received " + tokensToAdd + " tokens.");
+        }
+
+        updateTokenBalance(); // Initialize token balance display
+    </script>
+</body>
+</html>

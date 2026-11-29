@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="initial-scale=1, width=device-width" />
+    <link rel="stylesheet" href="dashboard1.css" />
+    <link rel="stylesheet" href="dashboard2.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+    />
+    <style>
+      /* CSS for centering and spacing */
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        margin: 0;
+      }
+
+      .clickable-box-container {
+        display: flex;
+        justify-content: center;
+        gap: 20px; /* Adjust the gap as needed */
+      }
+
+      .clickable-box {
+        width: 100px;
+        height: 100px;
+        background-color: #3498db;
+        color: #fff;
+        text-align: center;
+        line-height: 100px;
+        cursor: pointer;
+      }
+
+      .clickable-box:hover {
+        background-color: #2980b9;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="desktop-4">
+      <div class="desktop-4-item"></div>
+      <div class="eco-parent">
+        <b class="agri">
+          <a href="homepage.html"><button class="ebut">  E</button></a>
+          <span class="life">co.</span>
+        </b>
+        <div class="frame-child"></div>
+        <img class="image-6-icon" alt="" src="./public/image-6@2x.png" />
+
+        <b class="search">Search</b>
+        <img class="frame-item" alt="" src="./public/ellipse-13.svg" />
+
+        <img class="image-7-icon" alt="" src="./public/image-7@2x.png" />
+
+        <img class="frame-inner" alt="" src="./public/ellipse-14.svg" />
+      </div>
+      <b class="dashboard">Dashboard</b>
+      <a href="logout.html"><button class="log-out">Log Out</button></a>
+      <a href="Acc.html"><button class="account" id="accountText">Account</button></a>
+    </div>
+
+    <div class="clickable-box-container">
+      <div class="clickable-box" id="box1">
+        <!-- You can customize the content inside the box -->
+        <p>Box 1</p>
+      </div>
+
+      <div class="clickable-box" id="box2">
+        <!-- You can customize the content inside the box -->
+        <p>Box 2</p>
+      </div>
+    </div>
+  </body>
+</html>
